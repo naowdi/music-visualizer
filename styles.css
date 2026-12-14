@@ -1,0 +1,105 @@
+:root {
+    color-scheme: dark;
+    font-family: Arial, sans-serif;
+    background: #090d16;
+    color: #f8fafc;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    padding: 32px 16px;
+}
+
+.app {
+    width: min(100%, 960px);
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 8px;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.intro,
+.file-name,
+.status {
+    color: #cbd5e1;
+}
+
+.intro {
+    margin: 0 0 24px;
+}
+
+.file-picker,
+#play-btn {
+    display: inline-block;
+    min-height: 44px;
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 8px;
+    background: #3b82f6;
+    color: white;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.file-picker:hover,
+#play-btn:not(:disabled):hover {
+    background: #2563eb;
+}
+
+#audio-file {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+}
+
+#audio-file:focus-visible + .file-name {
+    outline: 2px solid #93c5fd;
+    outline-offset: 4px;
+}
+
+#play-btn {
+    margin-top: 12px;
+}
+
+#play-btn:disabled {
+    background: #475569;
+    cursor: not-allowed;
+}
+
+.file-name,
+.status {
+    min-height: 1.25em;
+    margin: 12px 0 0;
+    overflow-wrap: anywhere;
+}
+
+.status {
+    font-size: 0.9rem;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 28px;
+    border: 1px solid #1e293b;
+    border-radius: 12px;
+    background: #090d16;
+    box-shadow: 0 10px 30px rgb(0 0 0 / 35%);
+}

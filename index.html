@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090d16">
+    <meta name="description" content="A simple browser-based music visualizer.">
+    <title>Music Visualizer</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="app">
+        <h1>Music Visualizer</h1>
+        <p class="intro">Choose an audio file to see its frequencies come to life.</p>
+
+        <label class="file-picker" for="audio-file">Choose audio file</label>
+        <input id="audio-file" type="file" accept="audio/*">
+        <p id="file-name" class="file-name" aria-live="polite">No audio selected</p>
+
+        <button id="play-btn" type="button" disabled>Play</button>
+        <p id="status" class="status" role="status" aria-live="polite">Select an audio file to begin.</p>
+
+        <canvas id="canvas" width="960" height="420" aria-label="Audio frequency visualizer"></canvas>
+
+        <audio id="audio" preload="metadata"></audio>
+    </main>
+</body>
+</html>
