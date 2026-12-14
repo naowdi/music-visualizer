@@ -4,7 +4,7 @@ A lightweight audio visualizer that runs in your browser. Select an audio file f
 
 ## Open the project
 
-**Live project:** [Open Music Visualizer](https://naowdi10.github.io/music-visualizer/)
+**Live project:** [Open Music Visualizer](https://naowdi.github.io/music-visualizer/)
 
 The live link works after GitHub Pages is enabled for this repository.
 
@@ -18,11 +18,9 @@ Audio stays in your browser; the project does not upload or store selected files
 
 ## Publish on GitHub Pages
 
-1. Create a GitHub repository named `music-visualizer` under the account `Naowdi10`.
-2. Add the files in this folder to the repository's root. The root should contain `index.html`, `styles.css`, and `script.js`.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select the `main` branch and `/ (root)`, then save.
-5. After GitHub finishes deploying, visit <https://naowdi10.github.io/music-visualizer/>.
+1. In this repository, open **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**, select the `main` branch and `/ (root)`, then save.
+3. After GitHub finishes deploying, visit <https://naowdi.github.io/music-visualizer/>.
 
 ## Files
 
